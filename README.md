@@ -52,22 +52,34 @@ These skills ship **sensible defaults**, not the only way. Each `SKILL.md` state
 
 ## Quick start
 
-```bash
-# 1. Install Claude Code (skip if you already have it)
-npm install -g @anthropic-ai/claude-code
+From the root of **your** Symfony project:
 
-# 2. From the root of YOUR Symfony project, create the skills directory
+```bash
+# Install every skill:
+curl -sSL https://raw.githubusercontent.com/fatonh/symfony-skills/main/install.sh | bash
+
+# ...or only the ones you want (pass skill names):
+curl -sSL https://raw.githubusercontent.com/fatonh/symfony-skills/main/install.sh | bash -s -- doctrine-orm api-platform-resources dto-and-validation
+```
+
+The script copies the chosen skills into `.claude/skills/` (re-run any time to update). Don't have Claude Code yet? `npm install -g @anthropic-ai/claude-code`.
+
+<details>
+<summary>Prefer to install by hand (or without <code>curl | bash</code>)?</summary>
+
+```bash
+git clone https://github.com/fatonh/symfony-skills /tmp/symfony-skills
 mkdir -p .claude/skills
 
-# 3. Pull in the skills you want (clone this repo somewhere first)
-git clone https://github.com/fatonh/symfony-skills /tmp/symfony-skills
-cp -r /tmp/symfony-skills/skills/doctrine-orm            .claude/skills/
-cp -r /tmp/symfony-skills/skills/api-platform-resources  .claude/skills/
-cp -r /tmp/symfony-skills/skills/dto-and-validation      .claude/skills/
-
-# ...or install the whole set
+# a few skills...
+cp -r /tmp/symfony-skills/skills/doctrine-orm .claude/skills/
+# ...or the whole set
 cp -r /tmp/symfony-skills/skills/* .claude/skills/
+
+# or run the installer from the clone:
+/tmp/symfony-skills/install.sh doctrine-orm dto-and-validation
 ```
+</details>
 
 Claude Code auto-discovers anything in `.claude/skills/` and loads a skill automatically when your task matches its `description` trigger — no flags, no config.
 
