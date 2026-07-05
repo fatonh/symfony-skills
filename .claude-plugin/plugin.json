@@ -1,0 +1,11 @@
+{
+  "name": "symfony-skills",
+  "description": "Modern Symfony 7/8 conventions as Claude Code skills — Doctrine ORM 3, API Platform 4, REST controllers, DTOs & validation, security & JWT, Messenger, architecture patterns, and testing. Each skill states why it picks a pattern so you can override it.",
+  "author": {
+    "name": "Faton Haliti"
+  },
+  "homepage": "https://github.com/fatonh/symfony-skills",
+  "repository": "https://github.com/fatonh/symfony-skills",
+  "license": "MIT",
+  "keywords": ["symfony", "php", "doctrine", "api-platform", "conventions", "agent-skills"]
+}

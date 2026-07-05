@@ -1,0 +1,22 @@
+{
+  "name": "symfony-skills",
+  "owner": {
+    "name": "Faton Haliti"
+  },
+  "description": "Agent Skills teaching modern Symfony 7/8 conventions — Doctrine ORM 3, API Platform 4, DTOs & validation, security, testing, and more.",
+  "plugins": [
+    {
+      "name": "symfony-skills",
+      "source": "./",
+      "description": "Modern Symfony conventions as Claude Code skills: Doctrine ORM/queries/migrations, API Platform, REST controllers, DTOs & validation, security & JWT, messenger, architecture, and testing.",
+      "author": {
+        "name": "Faton Haliti"
+      },
+      "homepage": "https://github.com/fatonh/symfony-skills",
+      "repository": "https://github.com/fatonh/symfony-skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["symfony", "php", "doctrine", "api-platform", "conventions", "skills"]
+    }
+  ]
+}

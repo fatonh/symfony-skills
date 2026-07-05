@@ -52,10 +52,19 @@ These skills ship **sensible defaults**, not the only way. Each `SKILL.md` state
 
 ## Quick start
 
-From the root of **your** Symfony project:
+**As a Claude Code plugin** (recommended — installs all skills, auto-updates):
+
+```
+/plugin marketplace add fatonh/symfony-skills
+/plugin install symfony-skills@symfony-skills
+```
+
+Skills become available as `symfony-skills:<name>` in a new session — no file copying, and they update when you re-sync the marketplace.
+
+**Or as plain files in your project** (no plugin system, pick a subset). From the root of **your** Symfony project:
 
 ```bash
-# Install every skill:
+# every skill:
 curl -sSL https://raw.githubusercontent.com/fatonh/symfony-skills/main/install.sh | bash
 
 # ...or only the ones you want (pass skill names):
