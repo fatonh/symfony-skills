@@ -1,3 +1,5 @@
+
+
 # Symfony Skills for Claude Code
 
 > Production-ready [Claude Code](https://claude.com/claude-code) skills that teach the agent **your** Symfony conventions — not generic PHP from a 2019 blog post.
@@ -137,7 +139,7 @@ Claude Code auto-discovers anything in `.claude/skills/` and loads a skill autom
 ### Console / CLI
 | Skill | Use when |
 |---|---|
-| [`console-commands`](skills/console-commands) | `#[AsCommand]` commands, method-level commands on a service class (8.1+), typed CLI inputs via value resolvers / `#[MapInput]` DTOs |
+| [`console-commands`](skills/console-commands) | `#[AsCommand]` invokable commands (7.x), method-level commands on a service class (8.1+), typed CLI inputs via value resolvers / `#[MapInput]` DTOs |
 
 ## Before / After
 
